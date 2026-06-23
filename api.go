@@ -534,4 +534,6 @@ type apiFuncs struct {
 	// provider
 	getAvailableProviders     func(***byte, *int32) StatusHandle
 	releaseAvailableProviders func(**byte, int32) StatusHandle
+
+	appendExecutionProviderOpenVINOV2 func(SessionOptionsHandle, **byte, **byte, uintptr) StatusHandle
 }

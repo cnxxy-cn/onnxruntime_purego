@@ -138,6 +138,8 @@ func (e *Engine) initApi() error {
 	purego.RegisterFunc(&e.funcs.getAvailableProviders, e.api.GetAvailableProviders)
 	purego.RegisterFunc(&e.funcs.releaseAvailableProviders, e.api.ReleaseAvailableProviders)
 
+	purego.RegisterFunc(&e.funcs.appendExecutionProviderOpenVINOV2, e.api.SessionOptionsAppendExecutionProvider_OpenVINO_V2)
+
 	return nil
 }
 
